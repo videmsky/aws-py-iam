@@ -1,0 +1,10 @@
+[project]
+name = "aws-py-iam"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "pulumi>=3.0.0,<4.0.0",
+    "pulumi-aws>=7.0.0,<8.0.0",
+    "pulumi-pulumiservice>=0.31.0,<1.0.0",
+    "pyyaml>=6.0.0",
+]

@@ -1,0 +1,3 @@
+config:
+  aws-py-iam:account_id:
+    secure: AAABALAeRD8cliIs0Hdk4YNBBVdnY+y7U3MYnCawE0qQU2sPjrDh3vuCvBQ=
